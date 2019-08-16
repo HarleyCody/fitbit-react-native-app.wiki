@@ -1,8 +1,17 @@
 ## React-Native.
 
-As of 08/16/2019, react-native version is 0.58.*.*, you may not have to modify Manifest and Gradle files to run the app. 
+As of 08/16/2019, react-native version is 0.58.*.*, you may not have to modify Manifest and Gradle files to run the App.
+
+Try to use ScrollView first as it may not fit into the screen in every mobile.
+
+## Permission.
+
+This App requires communication with the server which is developing and migrating to ICTR. Assure your mobile has its Wi-Fi connected, so it can receive data.
+
+Generally, Promise warning(YellowBox) is related to the internet connection.
 
 ## APK
+
 If your APK running the codes of the old version, it will be settled by:
 ```bash
 react-native bundle --platform android --dev false --entry-file index.js --bundle-output android/app/src/main/assets/index.android.bundle --assets-dest android/app/src/main/res
