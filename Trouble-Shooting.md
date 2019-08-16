@@ -12,7 +12,7 @@ Generally, Promise warning(YellowBox) is related to the internet connection.
 
 ## APK
 
-If your APK running the codes of the old version, it will be settled by:
+If your APK runs the codes of the old version, it will be settled by:
 ```bash
 react-native bundle --platform android --dev false --entry-file index.js --bundle-output android/app/src/main/assets/index.android.bundle --assets-dest android/app/src/main/res
 ```
